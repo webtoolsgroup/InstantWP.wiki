@@ -87,8 +87,9 @@ I would remove all the plugins one by one (by removing the folder from wp-conten
 
 The only thing to caution you about is that IWP is *not* designed for public facing websites. There is no password on the MySQL database for instance. But you can use [ngrok](https://ngrok.com/) to allow secure access to a local webserver like InstantWP.
 
+-----
  
-Who is behind Instant WordPress?
+**Who is behind Instant WordPress?**
 
 Seamus Brady, a software developer from Dublin, Ireland is the creator of Instant WordPress.
 
