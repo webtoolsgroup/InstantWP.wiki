@@ -1,4 +1,4 @@
-### [Wiki Home](https://github.com/corvideon/InstantWP/wiki)
+### [Wiki Home](InstantWP-Wiki)
 ### [FAQ](FAQ)
 ### [Dependencies](Dependencies)
 ### [Building](Building)
