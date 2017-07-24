@@ -1,1 +1,97 @@
 # FAQ - Frequently Asked Questions
+
+**What is WordPress?**
+
+WordPress is an open source content management system for blogs and websites.
+You can find out more at the [WordPress website](http://wordpress.org).
+ 
+**What is InstantWP?**
+
+InstantWP is a version of WordPress that runs on your own Windows or macOS machine so that you can learn, test and develop WordPress websites quickly and easily.
+ 
+**What does InstantWP do?**
+
+InstantWP wraps an entire web server into a simple to use interface so that you can start, stop and use WordPress very easily.
+ 
+**So InstantWP can host my website?**
+
+No! InstantWP is only for testing and development! You will need a web hosting account with WordPress installed to get your website onto the internet.
+ 
+**Can I install InstantWP more than once?**
+
+Absolutely! We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different install for different projects. Just rename the folder that InstantWP is in. Only one installation of Instant WordPress will run at once though. You can install it as many times as you wish, but each site will not run when another site is running. There is a technical way to overcome this. See the Port Offset section in the InstantWP User Guide.
+ 
+**Will Multisite work on InstantWP?**
+
+I don’t support Multisite on InstantWP but it should work. Just follow the standard multisite install instuctions.
+ 
+**Will InstantWP work on a Mac?**
+
+Yes! The macOS is now fully supported from V5.0 onwards. 
+In fact InstantWP is developed on a Mac :)
+ 
+**I cannot delete or move InstantWP! Help!**
+
+It can happen that InstantWP does not shut down properly in the background. If this happens, you will need to reboot your machine and then delete or move the InstantWP files.
+ 
+**How do I put WordPress on a USB key?**
+
+Simple – just install InstantWP onto the USB key and it will run as usual.
+ 
+**Every time I try to install, the InstantWP Control Panel does not work. Any suggestions?**
+
+You can try some of the following
+– Try temporarily disabling your Windows or macOS Firewall and/or your anti virus or security software and see if that helps.
+– Sometimes InstantWP will not work if the folder path is too long. Try moving it.
+– Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop is this happens.
+ 
+**After entering the username “admin” I put a password of my choice and is rejecting it? What’s wrong?**
+
+Try ‘admin’ and ‘password’. That is the default InstantWP login.
+ 
+**When I log in (with admin/password) it takes me to “http://127.0.0.1:10080/wordpress/wp-login.php”. I can’t seem to change that – how to it tell it to go to my live WordPress site?**
+
+InstantWP is working as designed – it is just a local copy of WP on your machine.
+ 
+**Am I logging into my live WordPress website through InstantWP?**
+
+InstantWP knows nothing about your live WordPress website, they are completely separate unless you have exported your website into InstantWP.
+InstantWP is just a test WordPress server that runs on your local machine.
+ 
+ 
+**Yesterday I migrated a live server to InstantWP. Before I did this I changed the URL in the live site WordPress Dashboard from the actual live URL to the InstantWP URL. Now I can’t login as the site in InstantWP is forwarding me to the live site. What is wrong?**
+
+The problem might be that the website you migrated still has a reference to the live site URL.
+I use the plugin below to reset any URLs when this happens:
+http://wordpress.org/extend/plugins/wp-migrate-db/
+ 
+ 
+**Hi, I’m totally new to WordPress and I want to install a theme. When I click on the theme, I get a bunch of PHP files. Where do I start? What file do I access first, and how to I employ this theme?**
+
+A WordPress theme is just a bunch of php files. Normally it is transported as a zip file.
+To install it in InstantWP. just unzip the folder and place the folder into the Themes folder (the one that opens from the Themes button).
+It should appear in the WordPress admin section once you refresh it.
+The following link might help:
+http://codex.wordpress.org/Appearance_Themes_SubPanel
+ 
+**My theme does not work in InstantWP! Help?**
+
+Most of the time it is not InstantWP causing the problem 🙂 It is just WordPress after all. If you head over to the theme developers support forum at they should be able help.
+ 
+**I’m working on building a website using InstantWP. Everything worked fine until recently. When I open WordPress Admin, I would get a “500 Internal Server Error”. Please help us resolve this!??**
+
+This is usually the result of a plugin or theme gone bad!
+I would remove all the plugins one by one (by removing the folder from wp-content/plugins) and see if you can login then.
+ 
+**How do I access my InstantWP from a different machine?**
+
+The only thing to caution you about is that IWP is *not* designed for public facing websites. There is no password on the MySQL database for instance. But you can use [ngrok](https://ngrok.com/) to allow secure access to a local webserver like InstantWP.
+
+ 
+Who is behind Instant WordPress?
+
+Seamus Brady, a software developer from Dublin, Ireland is the creator of Instant WordPress.
+
+His company is called Corvideon.
+
+You can find out more about Seamus at http://www.seamusbrady.ie
