@@ -1,5 +1,3 @@
-# Welcome to the InstantWP wiki!
-
 ![](https://github.com/corvideon/InstantWP/blob/master/core/images/logo-top.png)
 
 * Got a question? Try the [FAQ](FAQ)
