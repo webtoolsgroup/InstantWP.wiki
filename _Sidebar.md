@@ -1,4 +1,4 @@
-### [Wiki Home](InstantWP-Wiki)
+### [Wiki Home](Home)
 ### [FAQ](FAQ)
 ### [Dependencies](Dependencies)
 ### [Building](Building)
