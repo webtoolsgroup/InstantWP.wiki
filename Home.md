@@ -2,6 +2,6 @@
 
 ## Frequently Asked Questions
 
-Please see the FAQ.
+Please see the [FAQ](FAQ).
 
 ## Building InstantWP
