@@ -1,5 +1,8 @@
 # Welcome to the InstantWP wiki!
 
+![](https://github.com/corvideon/InstantWP/blob/master/core/images/logo-top.png)
 
-* [FAQ](FAQ)
-* [Building](Building)
+* Got a question? Try the [FAQ](FAQ)
+* Want to build InstantWP? Look at [Building](Building)
+* Look at the [Dependencies](Dependencies) of InstantWP
+* A small bit of information on the [IWPServer](IWPServer)
