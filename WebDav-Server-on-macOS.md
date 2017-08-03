@@ -1,6 +1,6 @@
 InstantWP comes with a built-in WebDav server.
 
-You can mount this using the following files in macOS.
+You can mount this creating the files outlined below in macOS and then running them from the Terminal.
 
 Alternatively you can use the Finder menu Go->Connect to Server with the following:
 
