@@ -1,5 +1,7 @@
 InstantWP comes with a built-in WebDav server.
+
 You can mount this using the following files in macOS.
+
 Alternatively you can use the Finder menu Go->Connect to Server with the following:
 
 `http://iwp:iwp@127.0.0.1:10080/webdav/iwpserver.php`
