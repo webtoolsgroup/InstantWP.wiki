@@ -4,3 +4,4 @@
 * Want to build InstantWP? Look at [Building](Building)
 * Look at the [Dependencies](Dependencies) of InstantWP
 * A small bit of information on the [IWPServer](IWPServer)
+* [WebDav setup on macOS](WebDav-Server-on-macOS)
