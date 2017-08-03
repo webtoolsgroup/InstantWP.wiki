@@ -3,7 +3,7 @@
 ### [Dependencies](Dependencies)
 ### [Building](Building)
 ### [IWPServer](IWPServer)
-### [WebDav on OSX](IWPServer)
+### [WebDav on OSX](WebDav-Server-on-macOS)
 ----
 
 ![](https://github.com/corvideon/InstantWP/blob/master/core/images/logo-smaller.png)
