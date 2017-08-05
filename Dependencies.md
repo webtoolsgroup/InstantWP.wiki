@@ -18,6 +18,15 @@ Open-source file manager for web, written in JavaScript using jQuery and jQuery 
 	* Source code: https://github.com/Studio-42/elFinder/archive/2.1.26.zip
 	* License: https://github.com/Studio-42/elFinder/blob/master/LICENSE.md (BSD-style)
 
+### Web-Console
+
+Open-source file manager for web, written in JavaScript using jQuery and jQuery UI.
+
+	* Version v0.9.7
+	* Homepage: https://web-console.org
+	* Source code: https://github.com/nickola/web-console/archive/v0.9.7.zip
+	* License: GPL v3
+
 ## Platform Specific Dependencies
 
 These dependencies are bundled as binaries into a folder called 'platform' for each operating system and they are bundled as part of any release. They are listed here for convenience, you don't need to download or compile these files separately unless you wish to.
