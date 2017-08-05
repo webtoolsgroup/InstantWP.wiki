@@ -20,7 +20,7 @@ Open-source file manager for web, written in JavaScript using jQuery and jQuery 
 
 ### Web-Console
 
-Open-source file manager for web, written in JavaScript using jQuery and jQuery UI.
+Simple web-based remote shell in your browser.
 
 	* Version v0.9.7
 	* Homepage: https://web-console.org
