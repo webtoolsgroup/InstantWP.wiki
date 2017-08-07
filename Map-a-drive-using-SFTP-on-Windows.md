@@ -1,8 +1,8 @@
 If you wish to map a drive letter to InstantWP, you can do this by using third party software.
 
-[http://www.sftpnetdrive.com/ ]()
+SFTP Net Drive software is free for personal use: [http://www.sftpnetdrive.com/ ]()
 
-This software is free for personal use.
+Other software is also available: [http://www.sftp.net/clients ]()
 
 ## InstantWP Settings
 
