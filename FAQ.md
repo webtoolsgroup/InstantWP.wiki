@@ -67,7 +67,7 @@ You can try some of the following
  
 **After entering the username “admin” I put a password of my choice and is rejecting it? What’s wrong?**
 
-Try ‘admin’ and ‘password’. That is the default InstantWP login.
+Try ‘admin’ and ‘password’. That is the default WordPress InstantWP login.
 
 -----
  
@@ -125,6 +125,18 @@ I would remove all the plugins one by one (by removing the folder from wp-conten
 **How do I access my InstantWP from a different machine?**
 
 The only thing to caution you about is that IWP is *not* designed for public facing websites. There is no password on the MySQL database for instance. But you can use [ngrok](https://ngrok.com/) to allow secure access to a local webserver like InstantWP.
+
+-----
+
+-----
+
+**How do I directly access the files on the Virtual Machine? I don't want to use the Web File Manager.**
+
+Check out the links below on the Wiki:
+
+[https://github.com/corvideon/InstantWP/wiki/Mount-WebDav-Server-on-macOS ](https://github.com/corvideon/InstantWP/wiki/Mount-WebDav-Server-on-macOS)
+
+[https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows ](https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows)
 
 -----
  
