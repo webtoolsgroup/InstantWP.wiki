@@ -27,7 +27,15 @@ No! InstantWP is only for testing and development! You will need a web hosting a
  
 **Can I install InstantWP more than once?**
 
-Absolutely! We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different install for different projects. Just rename the folder that InstantWP is in. Only one installation of Instant WordPress will run at once though. You can install it as many times as you wish, but each site will not run when another site is running. There is a technical way to overcome this. See the Port Offset section in the InstantWP User Guide.
+Absolutely! We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different install for different projects. 
+
+Just rename the folder that InstantWP is in. 
+
+Only one installation of Instant WordPress will run at once though. 
+
+You can install it as many times as you wish, but each site will not run when another site is running. 
+
+There is a technical way to overcome this. See the Port Offset section in the InstantWP User Guide.
  
 -----
 
@@ -58,9 +66,12 @@ Simple – just install InstantWP onto the USB key and it will run as usual.
  
 **Every time I try to install, the InstantWP Control Panel does not work. Any suggestions?**
 
-You can try some of the following
+You can try some of the following:
+
 – Try temporarily disabling your Windows or macOS Firewall and/or your anti virus or security software and see if that helps.
+
 – Sometimes InstantWP will not work if the folder path is too long. Try moving it.
+
 – Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop is this happens.
 
 -----
