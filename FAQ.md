@@ -120,6 +120,15 @@ http://codex.wordpress.org/Appearance_Themes_SubPanel
 
 -----
  
+**I am getting an error starting a database connection just straight after InstantWP opens up the WordPress frontpage. What's wrong?**
+
+This is probably because you are too fast! The VM is still starting up the database. Generally waiting a few seconds or restarting InstantWP will fix this.
+
+-----
+
+
+-----
+ 
 **My theme does not work in InstantWP! Help?**
 
 Most of the time it is not InstantWP causing the problem 🙂 It is just WordPress after all. If you head over to the theme developers support forum at they should be able help.
