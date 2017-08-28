@@ -161,7 +161,7 @@ Check out the links below on the Wiki:
 [https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows ](https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows)
 
 -----
-**How do I show the QEMU window on startup? I need to see the Linux Virtual Machine starting to diagnose an issue.**
+**How do I show the QEMU window on startup? I need to see the Linux Virtual Machine booting to diagnose an issue.**
 
 Simple - on macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
 
