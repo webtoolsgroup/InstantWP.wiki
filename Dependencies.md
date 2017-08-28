@@ -73,7 +73,7 @@ Racket is a general-purpose programming language as well as the world’s first 
 	* Source code: https://github.com/racket
 	* License: https://github.com/racket/racket/blob/master/racket/src/COPYING_LESSER.txt (LGPL)
 
-### Open Source Dependencies -Windows Dependencies
+### Open Source Dependencies - Windows Dependencies
 
 ### QEMU
  
@@ -105,7 +105,7 @@ Free SFTP, SCP and FTP client for Windows.
 
 ### PuTTY / PLink
 
-PuTTY is a Windows SSH / Telnet client. Plink is a command-line interface to the PuTTY back end.
+PuTTY is a Telnet client, amongst other things.
  
 Version 0.67:
 
@@ -113,7 +113,15 @@ Version 0.67:
 	* Source code: https://the.earth.li/~sgtatham/putty/latest/putty-0.67.tar.gz
 	* License: http://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html (MIT) 
 
- 
+### KiTTY 
+
+KiTTY is a Windows SSH client.
+
+Version 0.69.0.2:
+
+	* Homepage: http://www.9bis.net/kitty/
+	* Source code: http://svn.9bis.com/websvn/listing
+	* License: http://svn.9bis.com/websvn/filedetails.php?repname=Sandbox&path=%2Fkitty%2Ftrunk%2FLICENCE.TXT (MIT) 
 
 ### Closed Source Dependencies
 
