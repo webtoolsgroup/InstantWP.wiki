@@ -152,8 +152,6 @@ The only thing to caution you about is that IWP is *not* designed for public fac
 
 -----
 
------
-
 **How do I directly access the files on the Virtual Machine? I don't want to use the Web File Manager.**
 
 Check out the links below on the Wiki:
