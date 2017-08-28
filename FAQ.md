@@ -70,7 +70,7 @@ You can try some of the following:
 
 – Try temporarily disabling your Windows or macOS Firewall and/or your anti virus or security software and see if that helps.
 
-– Sometimes InstantWP will not work if the folder path is too long. Try moving it.
+– Sometimes InstantWP will not work if the folder path is too long or if there are spaces in the directory. Try moving it.
 
 – Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop is this happens.
 
@@ -125,6 +125,10 @@ http://codex.wordpress.org/Appearance_Themes_SubPanel
 This is probably because you are too fast! The VM is still starting up the database. Generally waiting a few seconds or restarting InstantWP will fix this.
 
 -----
+ 
+**Why does the Customizer not work for my theme? It is hanging.**
+
+This behaviour is sometimes seen with particular themes on particular systems - the Twenty Seventeen theme is one of them. The Customizer is very slow to start. Normally if you wait, it will start. You could also try increasing the amount of RAM that InstantWP is using and restart InstantWP, that may help.
 
 
 -----
