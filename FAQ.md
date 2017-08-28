@@ -161,6 +161,13 @@ Check out the links below on the Wiki:
 [https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows ](https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows)
 
 -----
+**How do I show the QEMU window on startup? I need to see the Linux Virtual Machine starting to diagnose an issue.**
+
+Simple - on macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
+
+On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use this to start IWP rather than the default way of starting IWP. This specific batch file will show the QEMU window on startup.
+
+-----
  
 **Who is behind Instant WordPress?**
 
