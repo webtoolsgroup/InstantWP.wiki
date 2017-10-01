@@ -125,6 +125,19 @@ http://codex.wordpress.org/Appearance_Themes_SubPanel
 This is probably because you are too fast! The VM is still starting up the database. Generally waiting a few seconds or restarting InstantWP will fix this.
 
 -----
+
+**How do I fix the error “The uploaded file could not be moved to wp-content”? Or why am I getting WordPress permission errors?**
+
+These kind of errors can happen when you moved new files and folders into the WordPress root folder using SFTP or the Web File Manager. Basically, the web server user (apache) does not have the right access to manage the new files.
+
+There is a script supplied with IWP that should fix this.
+- Open up a new SSH session using the SSH Client button on the Advanced tab of the IWP Control Panel.
+- Type in the command below and press enter:
+ `scripts/reset-wp-permissions`
+
+That should fix the issue.
+
+-----
  
 **Why does the Customizer not work for my theme? It is hanging.**
 
