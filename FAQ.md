@@ -133,9 +133,20 @@ These kind of errors can happen when you moved new files and folders into the Wo
 There is a script supplied with IWP that should fix this.
 - Open up a new SSH session using the SSH Client button on the Advanced tab of the IWP Control Panel.
 - Type in the command below and press enter:
+
  `scripts/reset-wp-permissions`
 
 That should fix the issue.
+
+-----
+
+**When the size of one of the files in my site exceeded 4Gb, InstantWP stops working! What is wrong? Or is there a 64-bit Windows version of IWP available?**
+
+The Windows version of IWP is a 32-bit application, so it can only handle files up to 4GB. If your website contains files that are getting bigger than this, you may get some weird issues.
+
+There will be a 64-bit version at some stage in the future, but for now the Windows version of IWP is probably not suitable for your needs if your website is getting this big - sorry!
+
+The macOS version is 64-bit. The reason for the disparity in platforms is that 64-bit Windows is a new development platform in addition to 32-bit Windows - the 64-bit version will need to be rebuilt and tested from scratch and due to time pressures this is not a feasible project for now.
 
 -----
  
