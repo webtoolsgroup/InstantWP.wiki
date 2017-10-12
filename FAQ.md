@@ -21,13 +21,13 @@ InstantWP wraps an entire web server into a simple to use interface so that you 
 
 **So InstantWP can host my website?**
 
-No! InstantWP is only for testing and development! You will need a web hosting account with WordPress installed to get your website onto the internet.
+No! InstantWP is only for testing and development! You will need a web hosting account with WordPress installed to get your website onto the Internet.
 
 -----
  
 **Can I install InstantWP more than once?**
 
-Absolutely! We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different install for different projects. 
+Absolutely. We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different installation for different projects. 
 
 Just rename the folder that InstantWP is in. 
 
@@ -41,13 +41,13 @@ There is a technical way to overcome this. See the Port Offset section in the In
 
 **Will Multisite work on InstantWP?**
 
-I don’t support Multisite on InstantWP but it should work. Just follow the standard multisite install instructions.
+I don’t support Multisite on InstantWP but it should work. Just follow the standard multisite installation instructions.
 
 -----
  
 **Will InstantWP work on a Mac?**
 
-Yes! The macOS is now fully supported from V5.0 onwards. 
+Yes. The macOS is now fully supported from V5.0 onwards. 
 In fact InstantWP is developed on a Mac :)
 
 -----
@@ -72,17 +72,17 @@ You can try some of the following:
 
 – Sometimes InstantWP will not work if the folder path is too long or if there are spaces in the directory. Try moving it.
 
-– Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop is this happens.
+– Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop if this happens.
 
 -----
  
-**After entering the username “admin” I put a password of my choice and is rejecting it? What’s wrong?**
+**After entering the username “admin” I insert a password of my choice and it is rejecting it? What’s wrong?**
 
 Try ‘admin’ and ‘password’. That is the default WordPress InstantWP login.
 
 -----
  
-**When I log in (with admin/password) it takes me to “http://127.0.0.1:10080/wordpress/wp-login.php”. I can’t seem to change that – how to it tell it to go to my live WordPress site?**
+**When I log in (with admin/password) it takes me to: “http://127.0.0.1:10080/wordpress/wp-login.php”. I can’t seem to change that – how do I instruct it to go to my live WordPress site?**
 
 InstantWP is working as designed – it is just a local copy of WP on your machine.
 
@@ -159,11 +159,11 @@ This behaviour is sometimes seen with particular themes on particular systems - 
  
 **My theme does not work in InstantWP! Help?**
 
-Most of the time it is not InstantWP causing the problem 🙂 It is just WordPress after all. If you head over to the theme developers support forum at they should be able help.
+Most of the time it is not InstantWP causing the problem 🙂 . It is just WordPress after all. If you go over to the theme developers support forum they should be able help.
 
 -----
  
-**I’m working on building a website using InstantWP. Everything worked fine until recently. When I open WordPress Admin, I would get a “500 Internal Server Error”. Please help us resolve this!??**
+**I’m working on building a website using InstantWP. Everything worked fine until recently. When I open WordPress Admin, I would get a “500 Internal Server Error”. Please help me resolve this?**
 
 This is usually the result of a plugin or theme gone bad!
 I would remove all the plugins one by one (by removing the folder from wp-content/plugins) and see if you can login then.
@@ -195,7 +195,7 @@ On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use 
  
 **Who is behind Instant WordPress?**
 
-Seamus Brady, a software developer from Dublin, Ireland is the creator of Instant WordPress.
+Seamus Brady, a software developer from Dublin, Ireland, is the creator of Instant WordPress.
 
 His company is called Corvideon.
 
