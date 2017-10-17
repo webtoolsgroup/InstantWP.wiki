@@ -4,7 +4,7 @@
 ### [Building](Building)
 ### [IWPServer](IWPServer)
 ### [WebDav Server on macOS](Mount-WebDav-Server-on-macOS)
-### [SFTP drive on Windows](Map-a-drive-using-SFTP-on-Win)
+### [SFTP drive on Windows](Map-a-drive-using-SFTP-on-Windows)
 ----
 
 ![](https://github.com/corvideon/InstantWP/blob/master/core/images/logo-smaller.png)
