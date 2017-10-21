@@ -196,7 +196,7 @@ On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use 
 
 **How do I add new software to IWPServer?**
 
-You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add curl, a command-line download utility, simple open an SSH session (using the SSH button on the advanced tab) and then type the following commands:
+You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add cURL, a command-line download utility, simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
 
  `sudo apk update`
 
