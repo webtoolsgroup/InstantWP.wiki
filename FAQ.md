@@ -185,6 +185,7 @@ Check out the links below on the Wiki:
 [https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows ](https://github.com/corvideon/InstantWP/wiki/Map-a-drive-using-SFTP-on-Windows)
 
 -----
+
 **How do I show the QEMU window on startup? I need to see the Linux Virtual Machine booting to diagnose an issue.**
 
 Simple - on macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
@@ -192,7 +193,17 @@ Simple - on macOS, change the ShowQEMUWindow setting in the config file to 'yes'
 On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use this to start IWP rather than the default way of starting IWP. This specific batch file will show the QEMU window on startup.
 
 -----
- 
+
+**How do I add new software to IWPServer?
+
+You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add curl, a command-line download utility, simple open an SSH session (using the SSH button on the advanced tab) and then type the following commands:
+
+ `sudo apk update`
+
+ `sudo apk add curl`
+
+-----
+
 **Who is behind Instant WordPress?**
 
 Seamus Brady, a software developer from Dublin, Ireland, is the creator of Instant WordPress.
