@@ -199,6 +199,7 @@ On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use 
 You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add curl, a command-line download utility, simple open an SSH session (using the SSH button on the advanced tab) and then type the following commands:
 
  `sudo apk update`
+
  `sudo apk add curl`
 
 -----
