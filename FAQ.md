@@ -204,6 +204,12 @@ You use the built-in apk tool (an Alpine Linux tool). For instance, if you want 
 
 -----
 
+**What is the minimum size USB flash drive needed to install and run IWP?**
+
+In general, IWP needs about 300MB (it may get bigger as your site gets bigger) so a 1GB USB key would do at the start. But a few gigabytes to spare is probably better so try to get a 4GB key if you can.
+
+-----
+
 **Who is behind Instant WordPress?**
 
 Seamus Brady, a software developer from Dublin, Ireland, is the creator of Instant WordPress.
