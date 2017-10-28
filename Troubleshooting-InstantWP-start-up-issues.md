@@ -27,11 +27,26 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 ## The InstantWP progress bar appears to hang
 
+* Try letting the InstantWP Control Panel appear (it should take a minute or two) and then [restart the database or web server](#restart-the-database-or-web-server-using-the-ssh-terminal) as appropriate.
+
+## The InstantWP Control Panel Freezes
+
 * [Force the InstantWP process to quit](#stop-instantwp-running-if-it-hangs).
-* Restart InstantWP. If the problem happens again, force the program to quit again.
 * [Start up InstantWP with the QEMU menu showing](#show-the-qemu-window-on-startup).
 * [Check the database and web server are starting correctly using the QEMU menu](#check-the-database-and-web-server-using-the-qemu-window).
 * Try letting the InstantWP Control Panel appear and then [restart the database or web server](#restart-the-database-or-web-server-using-the-ssh-terminal) as appropriate.
+
+## You get a '500 Internal Error' When You Access WordPress
+
+* [Check the web server are running using PHPInfo](#check-the-web-server-is-working-using-phpinfo).
+* If the webserver has not started correctly, then [restart the web server](#restart-the-database-or-web-server-using-the-ssh-terminal).
+* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager.
+
+## You get a 'site cannot be reached error' When You Access WordPress
+
+* [Check the web server are running using PHPInfo](#check-the-web-server-is-working-using-phpinfo).
+* If the webserver has not started correctly, then [restart the database or web server](#restart-the-database-or-web-server-using-the-ssh-terminal) as appropriate.
+* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager.
 
 
 <hr/>
