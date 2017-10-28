@@ -19,6 +19,18 @@ Here are some things you can try for specific issues...
 
 ## You downloaded InstantWP and it won't unzip
 
+The downloaded file has possibly been corrupted during the download. This happens sometimes. Just download it again.
+
+## The InstantWP progress bar hangs and the InstantWP Control Panel does not open
+
+
+
+# How to stop InstantWP background services
+
+* On Windows, start the Task Manager (right click on the Task Bar and choose Task Manager). Go to the Details tab and choose any processes starting with 'instantwp'. Select these tasks and click the End Task button.
+* On macOS, start the Activity Monitor. Select any processes starting with 'instantwp' and click the Force Quit button on the menubar (the button with the X).
+
+
 Here are a few things you can try 
  Normally the InstantWP Control Panel will start up fine and then when you open a web browser you will gate an error and 
  127.0.0.1 refused to connect error
