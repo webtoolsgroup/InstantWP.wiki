@@ -25,7 +25,14 @@ Here are some things you can try for specific issues.
 
 The downloaded file has possibly been corrupted during the download. This happens sometimes. Just download it again.
 
-## The InstantWP progress bar hangs
+## The InstantWP progress bar appears to hang
+
+* [Force the InstantWP process to quit](#stop-instantwp-running-if-it-hangs).
+* Restart InstantWP. If the problem happens again, force the program to quit again.
+* [Start up InstantWP with the QEMU menu showing](#show-the-qemu-window-on-startup).
+* [Check the database and web server are starting correctly using the QEMU menu](#check-the-database-and-web-server-using-the-qemu-window).
+* Try letting the InstantWP Control Panel appear and then [restart the database or web server](#restart-the-database-or-web-server-using-the-ssh-terminal) as appropriate.
+
 
 <hr/>
 
