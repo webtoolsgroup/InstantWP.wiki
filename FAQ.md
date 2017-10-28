@@ -230,7 +230,7 @@ In general, IWP needs about 300MB (it may get bigger as your site gets bigger) s
 
 -----
 
-***When I install new themes and plugins within my IWP install, or add images to the WP media library, where are they being installed/saved? I have IWP on a flash drive and looked in several folders and don't see any of the themes/plugins/images I added to my IWP test site.***
+**When I install new themes and plugins within my IWP install, or add images to the WP media library, where are they being installed/saved? I have IWP on a flash drive and looked in several folders and don't see any of the themes/plugins/images I added to my IWP test site.**
 
 IWP has changed since v4.5 - in v5+ there are no theme/plugin folders on your machine as there used to be. Instead, they are actually contained on the Linux Virtual Machine. You access them via the Web File Manager which is accessible on the IWP Control Panel. 
 
