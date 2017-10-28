@@ -35,10 +35,15 @@ The downloaded file has possibly been corrupted during the download. This happen
 When you need to see the Linux Virtual Machine booting to diagnose an issue.
 * On macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
 * On Windows, open the Start-InstantWP.bat in a text editor (Notepad is fine). Edit the line 
+
     `start /min  bin\HideQEMUWindow.exe &`
+
 and add REM to the beginning to be 
+
     `REM start /min  bin\HideQEMUWindow.exe &`
+
 This means Windows will ignore this line and the QEMU window will be shown.
+
 ![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/start-bat-troubleshoot.png)
 
 
