@@ -8,7 +8,10 @@ However, for various reasons you will sometimes get problems when InstantWP star
 # First Things To Do
 
 The most important first thing is:
-* DON'T PANIC.
+* DON'T PANIC: You just spent weeks working on a theme and now InstantWP won't start and you think you have lost all your work. This is very rare. Normally you can get InstantWP back up and running again. 
+* Take backups before any troubleshooting: As InstantWP is just a folder, take a copy of the InstantWP installation before troubleshooting, even if you think it is completely broken. It may save some tears later. Place it in a backup folder somewhere and leave it there.
+* Take backups as you go: You should be backing up your code anyway as you make changes. There are [dozens of backup plugins available](https://wordpress.org/plugins/search/backup/). There is something for every budget, free or otherwise. You owe it to yourself to try a few and see what works for you. Most will work fine in InstantWP.
+
 
 Here are a few things you can try 
  Normally the InstantWP Control Panel will start up fine and then when you open a web browser you will gate an error and 
