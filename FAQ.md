@@ -74,6 +74,8 @@ You can try some of the following:
 
 – Some users have tried running InstantWP from the Windows or Program Files subdirectory. This may work or you may get permission problems. Try running InstantWP from the desktop if this happens.
 
+Also see the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
+
 -----
  
 **After entering the username “admin” I insert a password of my choice and it is rejecting it? What’s wrong?**
@@ -167,6 +169,8 @@ Most of the time it is not InstantWP causing the problem 🙂 . It is just WordP
 
 This is usually the result of a plugin or theme gone bad!
 I would remove all the plugins one by one (by removing the folder from wp-content/plugins) and see if you can login then.
+
+Also see the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
  
 -----
 
@@ -192,12 +196,24 @@ See the [troubleshooting guide in the wiki](https://github.com/corvideon/Instant
 
 -----
 
-
 **InstantWP does not start for me / I am getting a 500 error when accessing WordPress / The database or web server is not working!**
 
 See the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
 
 -----
+
+**How do I add upgrade PHP / MySQL in IWPServer?**
+
+You use the built-in apk tool (an Alpine Linux tool). Simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
+
+ `sudo apk update`
+
+ `sudo apk upgrade`
+
+For more information see the [Alpine Linux web page](https://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management).
+
+-----
+
 **How do I add new software to IWPServer?**
 
 You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add cURL, a command-line download utility, simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
