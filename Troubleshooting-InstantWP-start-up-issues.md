@@ -33,9 +33,13 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 The tips below will help fix problems.
 
-## Check the web server using PHPInfo
+## Check that the web server is working using PHPInfo
 
-If you wish to do a quick check that the web server is working correctly, you can check using the built-in PHP Info button on the Advanced Tab of the InstantWP Control Panel. If this opens up and shows the PHP version, then the web server is working.
+## Check that the web server is working using PHPInfo
+
+If you wish to do a quick check that the web server is working correctly, you can check using the built-in PHP Info button on the Advanced Tab of the InstantWP Control Panel. 
+
+If this opens up and shows the PHP version, then the web server is working.
 
 ## Stop InstantWP Running if it Hangs
 
