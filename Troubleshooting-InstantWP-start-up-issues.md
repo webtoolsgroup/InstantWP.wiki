@@ -101,3 +101,16 @@ To check the database server, do the following:
 * Type the command `sudo rc-service mariadb service` and then hit enter.
 * If the web server is running, it should say `status: started`.
 
+## Restart the Database or Web Server using the SSH Terminal
+
+Start the SSH Terminal by using the SSH Terminal button on the Advanced Tab of the InstantWP Control Panel.
+
+To restart the web server, do the following:
+
+* Type the command `sudo rc-service apache2 restart` and then hit enter.
+* The web server should restart without an error.
+
+To restart the database server, do the following:
+
+* Type the command `sudo rc-service mariadb restart` and then hit enter.
+* The web server should restart without an error.
