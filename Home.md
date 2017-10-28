@@ -6,3 +6,4 @@
 * A small bit of information on the [IWPServer](IWPServer)
 * [WebDav setup on macOS](WebDav-Server-on-macOS)
 * [Map a drive using SFTP on Windows](Map-a-drive-using-SFTP-on-Windows)
+* [Troubleshooting InstantWP start up issues](Troubleshooting-InstantWP-start-up-issues)
