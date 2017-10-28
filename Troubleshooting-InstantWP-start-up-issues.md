@@ -7,7 +7,7 @@ However, for various reasons you will sometimes get problems when InstantWP star
 
 <hr/>
 
-# First Things to Do
+# 1 - First Things to Do
 
 The most important first thing is:
 * **DON'T PANIC**: You just spent weeks working on a theme and now InstantWP won't start and you think you have lost all your work. This is very rare. Normally you can get InstantWP back up and running again. 
@@ -17,7 +17,7 @@ The most important first thing is:
 
 <hr/>
 
-# Specific Types of InstantWP Issues
+# 2 - Specific Types of InstantWP Issues
 
 Here are some things you can try for specific issues.
 
@@ -51,7 +51,7 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 <hr/>
 
-# Specific InstantWP Troubleshooting Tips
+# 3 - Specific InstantWP Troubleshooting Tips
 
 The tips below will help fix problems.
 
