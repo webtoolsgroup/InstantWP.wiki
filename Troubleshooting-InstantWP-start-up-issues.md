@@ -5,7 +5,11 @@ The software underneath InstantWP (QEMU, Alpine Linux) is very similar to the so
 
 However, for various reasons you will sometimes get problems when InstantWP starts up. As InstantWP is completely portable, it relies on a set of background services to be available so that it will work. If these services are blocked or not started correctly, then you may need to troubleshoot your problem.
 
-# [First Things to Try](#first)
+* [First Things to Do](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues/#first)
+
+# [First Things to Do](#first)
+# [Specific InstantWP Issues](#issues)
+# [Specific InstantWP Skills](#skills)
 
 The most important first thing is:
 * **DON'T PANIC**: You just spent weeks working on a theme and now InstantWP won't start and you think you have lost all your work. This is very rare. Normally you can get InstantWP back up and running again. 
@@ -13,7 +17,7 @@ The most important first thing is:
 * **Take backups as you go**: You should be backing up your code anyway as you make changes. There are [dozens of backup plugins available](https://wordpress.org/plugins/search/backup/). There is something for every budget, free or otherwise. You owe it to yourself to try a few and see what works for you. Most will work fine in InstantWP.
 * **Check your firewall and anti-virus (AV) software**: InstantWP will launch various network services at startup and sometimes these will get blocked by over-zealous firewall and AV software. Try turning these off temporarily and see if InstantWP starts correctly again. If so, you may need to adjust the firewall / AV settings to allow InstantWP to work. Don't forget to turn the firewall and AV back on!
 
-# Specific Types of InstantWP Issues
+#[Specific Types of InstantWP Issues](#issues)
 
 Here are some things you can try for specific issues.
 
@@ -23,7 +27,7 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 ## The InstantWP progress bar hangs
 
-# Specific InstantWP Skills
+# (Specific InstantWP Skills)(#skills)
 
 The skills below will help fix problems.
 
