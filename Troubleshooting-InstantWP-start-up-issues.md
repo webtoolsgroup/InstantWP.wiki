@@ -25,7 +25,7 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 # Specific InstantWP Skills
 
-The skills below will help fix problems/
+The skills below will help fix problems.
 
 ## Stop InstantWP background services
 
@@ -33,9 +33,11 @@ The skills below will help fix problems/
 
 * On macOS, start the Activity Monitor. Select any processes starting with 'instantwp' and click the Force Quit button on the menubar (the button with the X).
 
-# How to show the QEMU window on startup
+## Show the QEMU window on startup
 
-When you need to see the Linux Virtual Machine booting to diagnose an issue.
+QEMU is the software that runs the Linux Virtual Machine (VM) is InstantWP.
+This is the server that actually runs WordPress. This skill is for when you need to see the Linux Virtual Machine booting to diagnose an issue.
+
 * On macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
 * On Windows, open the Start-InstantWP.bat in a text editor (Notepad is fine). Edit the line 
 
@@ -45,9 +47,13 @@ and add REM to the beginning to be
 
 `REM start /min  bin\HideQEMUWindow.exe &`
 
-This means Windows will ignore this line and the QEMU window will be shown.
+See the image below to see what this looks like:
 
 ![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/start-bat-troubleshoot.png)
+
+This means Windows will ignore this line and the QEMU window will be shown.
+
+## See if the Database and Web Server has started in the QEMU Window
 
 
 Here are a few things you can try 
