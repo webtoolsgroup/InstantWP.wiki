@@ -202,18 +202,6 @@ See the [troubleshooting guide in the wiki](https://github.com/corvideon/Instant
 
 -----
 
-**How do I add upgrade PHP / MySQL in IWPServer?**
-
-You use the built-in apk tool (an Alpine Linux tool). Simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
-
- `sudo apk update`
-
- `sudo apk upgrade`
-
-For more information see the [Alpine Linux web page](https://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management).
-
------
-
 **How do I add new software to IWPServer?**
 
 You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add cURL, a command-line download utility, simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
@@ -221,6 +209,18 @@ You use the built-in apk tool (an Alpine Linux tool). For instance, if you want 
  `sudo apk update`
 
  `sudo apk add curl`
+
+-----
+
+**How do I upgrade PHP / MySQL to the latest version in IWPServer?**
+
+You use the built-in apk tool (an Alpine Linux tool). Simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
+
+ `sudo apk update`
+
+ `sudo apk upgrade`
+
+This will upgrade all software to the latest available. Be careful though and see the [Alpine Linux web page](https://wiki.alpinelinux.org/wiki/Alpine_Linux_package_management) on package management first, just in case something breaks!
 
 -----
 
