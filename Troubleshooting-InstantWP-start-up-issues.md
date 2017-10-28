@@ -9,6 +9,7 @@ However, for various reasons you will sometimes get problems when InstantWP star
 
 * Read through [Section 1 - First things to do](#1---first-things-to-do) as this may have some quick fixes.
 * Look at the problems listed in [Section 2 for suggested fixes to common issues](#2---specific-types-of-instantwp-issues).
+* [Section 3](#3---specific-instantwp-troubleshooting-tips) lists some tips for troubleshooting InstantWP.
 
 <hr/>
 
@@ -45,13 +46,13 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 * [Check the web server are running using PHPInfo](#check-the-web-server-is-working-using-phpinfo).
 * If the webserver has not started correctly, then [restart the web server](#restart-the-database-or-web-server-using-the-ssh-terminal).
-* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager.
+* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager. Try loading WordPress in the web browser after each one to see if that fixes the issue.
 
 ## You get a 'site cannot be reached error' When You Access WordPress
 
 * [Check the web server are running using PHPInfo](#check-the-web-server-is-working-using-phpinfo).
 * If the webserver has not started correctly, then [restart the database or web server](#restart-the-database-or-web-server-using-the-ssh-terminal) as appropriate.
-* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager.
+* If this does not fix the issue, then try removing the WordPress plugins one by one using the Web File Manager. Try loading WordPress in the web browser after each one to see if that fixes the issue.
 
 
 <hr/>
