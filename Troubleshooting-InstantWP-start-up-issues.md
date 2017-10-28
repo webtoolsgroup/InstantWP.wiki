@@ -7,7 +7,7 @@ However, for various reasons you will sometimes get problems when InstantWP star
 
 <hr/>
 
-## First Things to Do
+# First Things to Do
 
 The most important first thing is:
 * **DON'T PANIC**: You just spent weeks working on a theme and now InstantWP won't start and you think you have lost all your work. This is very rare. Normally you can get InstantWP back up and running again. 
@@ -33,7 +33,7 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 The tips below will help fix problems.
 
-## Stop InstantWP background services
+## Stop InstantWP Running if it Hangs
 
 **On macOS**
 
@@ -82,3 +82,12 @@ You should be able to see that the database and web server have started up by lo
 See the image below with these lines highlighted:
 
 ![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/qemu-troubleshoot.png)
+
+## Check the Database and Web Server using the SSH Terminal
+
+You can check to see if the database and web server are running by using the SSH Terminal by typing in some simple commands. 
+
+Start the SSH Terminal by using the SSH Terminal button on the Advanced Tab of the InstantWP Control Panel. See the image below:
+
+![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/ssh-troubleshoot.png)
+
