@@ -26,8 +26,13 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 # How to stop InstantWP background services
 
-* On Windows, start the Task Manager (right click on the Task Bar and choose Task Manager). Go to the Details tab and choose any processes starting with 'instantwp'. Select these tasks and click the End Task button.
-* On macOS, start the Activity Monitor. Select any processes starting with 'instantwp' and click the Force Quit button on the menubar (the button with the X).
+## How to stop InstantWP background services on Windows
+
+On Windows, start the Task Manager (right click on the Task Bar and choose Task Manager). Go to the Details tab and choose any processes starting with 'instantwp'. Select these tasks and click the End Task button.
+
+## How to stop InstantWP background services on macOS 
+
+On macOS, start the Activity Monitor. Select any processes starting with 'instantwp' and click the Force Quit button on the menubar (the button with the X).
 
 # How to show the QEMU window on startup
 
