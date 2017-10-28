@@ -21,14 +21,20 @@ Here are some things you can try for specific issues...
 
 The downloaded file has possibly been corrupted during the download. This happens sometimes. Just download it again.
 
-## The InstantWP progress bar hangs and the InstantWP Control Panel does not open
-
+## The InstantWP progress bar hangs
 
 
 # How to stop InstantWP background services
 
 * On Windows, start the Task Manager (right click on the Task Bar and choose Task Manager). Go to the Details tab and choose any processes starting with 'instantwp'. Select these tasks and click the End Task button.
 * On macOS, start the Activity Monitor. Select any processes starting with 'instantwp' and click the Force Quit button on the menubar (the button with the X).
+
+# How to show the QEMU window on startup
+
+When you need to see the Linux Virtual Machine booting to diagnose an issue.
+* On macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
+* On Windows, open the Start-InstantWP.bat in a text editor (Notepad is fine). Edit the line 'start /min  bin\HideQEMUWindow.exe &' and add REM to the beginning to be 'REM start /min  bin\HideQEMUWindow.exe &'. This means Windows will ignore this line and the QEMU window will be shown.
+![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/start-bat-troubleshoot.png)
 
 
 Here are a few things you can try 
