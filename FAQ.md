@@ -188,12 +188,16 @@ Check out the links below on the Wiki:
 
 **How do I show the QEMU window on startup? I need to see the Linux Virtual Machine booting to diagnose an issue.**
 
-Simple - on macOS, change the ShowQEMUWindow setting in the config file to 'yes' and restart IWP.
-
-On Windows, look in the bin folder for the file OnStart-IWP-Show-QEMU.bat - use this to start IWP rather than the default way of starting IWP. This specific batch file will show the QEMU window on startup.
+See the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
 
 -----
 
+
+**InstantWP does not start for me / I am getting a 500 error when accessing WordPress / The database or web server is not working!**
+
+See the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
+
+-----
 **How do I add new software to IWPServer?**
 
 You use the built-in apk tool (an Alpine Linux tool). For instance, if you want to add cURL, a command-line download utility, simply open an SSH session (using the SSH button on the Advanced Tab) and then type the following commands:
