@@ -91,3 +91,13 @@ Start the SSH Terminal by using the SSH Terminal button on the Advanced Tab of t
 
 ![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/ssh-troubleshoot.png)
 
+To check the web server, do the following:
+
+* Type the command 'sudo rc-service apache2 service` and then hit enter.
+* If the web server is running, it should say 'status: started`.
+
+To check the database server, do the following:
+
+* Type the command 'sudo rc-service mariadb service` and then hit enter.
+* If the web server is running, it should say 'status: started`.
+
