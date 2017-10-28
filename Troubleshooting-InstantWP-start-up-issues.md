@@ -7,9 +7,9 @@ However, for various reasons you will sometimes get problems when InstantWP star
 
 * [First Things to Do](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues/#first)
 
-# [First Things to Do](#first)
-# [Specific InstantWP Issues](#issues)
-# [Specific InstantWP Skills](#skills)
+*[First Things to Do](#first)
+*[Specific InstantWP Issues](#issues)
+*[Specific InstantWP Skills](#skills)
 
 The most important first thing is:
 * **DON'T PANIC**: You just spent weeks working on a theme and now InstantWP won't start and you think you have lost all your work. This is very rare. Normally you can get InstantWP back up and running again. 
