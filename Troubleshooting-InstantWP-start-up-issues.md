@@ -5,8 +5,6 @@ The software underneath InstantWP (QEMU, Alpine Linux) is very similar to the so
 
 However, for various reasons you will sometimes get problems when InstantWP starts up. As InstantWP is completely portable, it relies on a set of background services to be available so that it will work. If these services are blocked or not started correctly, then you may need to troubleshoot your problem.
 
-* [First Things to Do](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues/#first)
-
 *[First Things to Do](#first)
 *[Specific InstantWP Issues](#issues)
 *[Specific InstantWP Skills](#skills)
