@@ -13,9 +13,9 @@ The most important first thing is:
 * **Take backups as you go**: You should be backing up your code anyway as you make changes. There are [dozens of backup plugins available](https://wordpress.org/plugins/search/backup/). There is something for every budget, free or otherwise. You owe it to yourself to try a few and see what works for you. Most will work fine in InstantWP.
 * **Check your firewall and anti-virus (AV) software**: InstantWP will launch various network services at startup and sometimes these will get blocked by over-zealous firewall and AV software. Try turning these off temporarily and see if InstantWP starts correctly again. If so, you may need to adjust the firewall / AV settings to allow InstantWP to work. Don't forget to turn the firewall and AV back on!
 
-# Specific Issues
+# Specific Types of InstantWP Issues
 
-Here are some things you can try for specific issues...
+Here are some things you can try for specific issues.
 
 ## You downloaded InstantWP and it won't unzip
 
@@ -23,8 +23,11 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 ## The InstantWP progress bar hangs
 
+# Specific InstantWP Skills
 
-# How to stop InstantWP background services
+The skills below will help fix problems/
+
+## Stop InstantWP background services
 
 * On Windows, start the Task Manager (right click on the Task Bar and choose Task Manager). Go to the Details tab and choose any processes starting with 'instantwp'. Select these tasks and click the End Task button.
 
