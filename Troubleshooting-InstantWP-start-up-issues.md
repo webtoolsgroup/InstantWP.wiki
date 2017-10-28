@@ -35,7 +35,7 @@ The tips below will help fix problems.
 
 ## Check that the web server is working using PHPInfo
 
-## Check that the web server is working using PHPInfo
+## Check the Web Server is Working Using PHPInfo
 
 If you wish to do a quick check that the web server is working correctly, you can check using the built-in PHP Info button on the Advanced Tab of the InstantWP Control Panel. 
 
