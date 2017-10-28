@@ -23,9 +23,9 @@ The downloaded file has possibly been corrupted during the download. This happen
 
 ## The InstantWP progress bar hangs
 
-# (Specific InstantWP Skills)(#skills)
+# Specific InstantWP Troubleshooting Tips
 
-The skills below will help fix problems.
+The tips below will help fix problems.
 
 ## Stop InstantWP background services
 
@@ -41,7 +41,7 @@ Start the Task Manager (right click on the Task Bar and choose Task Manager). Go
 ## Show the QEMU window on startup
 
 QEMU is the software that runs the Linux Virtual Machine (VM) is InstantWP.
-This is the server that actually runs WordPress. This skill is for when you need to see the Linux Virtual Machine booting to diagnose an issue.
+This is the server that actually runs WordPress. This tip is for when you need to see the Linux Virtual Machine booting to diagnose an issue.
 
 **On macOS**
 
@@ -64,7 +64,6 @@ See the image below to see what this looks like:
 This means Windows will ignore this line and the QEMU window will be shown.
 
 
+## Check the Database and Web Server using the QEMU Window
 
-## See if the Database and Web Server has started in the QEMU Window
-
-
+![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/start-bat-troubleshoot.png)
