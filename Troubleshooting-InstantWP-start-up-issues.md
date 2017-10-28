@@ -66,4 +66,13 @@ This means Windows will ignore this line and the QEMU window will be shown.
 
 ## Check the Database and Web Server using the QEMU Window
 
-![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/start-bat-troubleshoot.png)
+Once the QEMU window starts, you will see the various Linux services starting up.
+
+You should be able to see that the database and web server have started up by looking at the services.
+
+* The web server should have started correctly if the line 'starting apache2` is shown without errors.
+* The database server should have started correctly if the line `starting mariadb' is shown without errors.
+
+See the image below with these lines highlighted:
+
+![](https://github.com/corvideon/InstantWP/blob/master/web-components/faq/qemu-troubleshoot.png)
