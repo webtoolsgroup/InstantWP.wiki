@@ -33,7 +33,7 @@ Just rename the folder that InstantWP is in.
 
 Only one installation of Instant WordPress will run at once though. 
 
-You can install it as many times as you wish, but each site will not run when another site is running. 
+You can install it as many times as you wish, but each site will not run when another site is running unless you change the configuration as [outlined in the wiki](Running-multiple-installations-of-InstantWP-at-the-same-time).
 
 There is a technical way to overcome this. See the Port Offset section in the InstantWP User Guide.
  
