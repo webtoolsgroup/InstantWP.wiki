@@ -68,7 +68,7 @@ The tips below will help fix problems.
 If the system is running slowly or seems to be running out of resources, you can increase the amount of RAM that InstantWP uses.
 
 * Simple open the InstantWP configuration file using the Edit Config File on the Advanced Tab of the Control Panel.
-* Edit the line `RAM=268` to be `RAM=512 `or `RAM=1024`.
+* Edit the line `RAM=268` to be `RAM=512` or `RAM=1024`.
 * Save the file and restart InstantWP.
 
 ## Check the Web Server is Working Using PHPInfo
