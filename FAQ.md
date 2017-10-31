@@ -35,6 +35,13 @@ Only one installation of Instant WordPress will run at once though.
 
 You can install it as many times as you wish and if you change the configuration as [outlined in the wiki](Running-multiple-installations-of-InstantWP-at-the-same-time) each site will run independently. 
  
+
+-----
+
+**How do I turn off the "Get the Deployment Guide" button?**
+
+Edit the configuration file and set the showDeployInfo setting to "no".
+
 -----
 
 **Will Multisite work on InstantWP?**
