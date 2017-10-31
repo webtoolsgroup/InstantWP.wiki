@@ -1,6 +1,10 @@
 ## Overview
 
-You can run several installations of InstantWP at the same time, but you need to separate the installations so that they do not interfere with each other. You do this by giving each installation a separate PortOffset number.  This number is added to the port numbers to make each installation unique - for example, the HTTP port is (80 + the PortOffset of 10000) = 10080.
+You can run several installations of InstantWP at the same time, but you need to separate the installations so that they do not interfere with each other. 
+
+You do this by giving each installation a separate PortOffset number. See the User Guide for more details if you wish. 
+
+This number is added to the port numbers to make each installation unique - for example, the HTTP port is (80 + the PortOffset of 10000) = 10080.
 
 ## Example
 
