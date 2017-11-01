@@ -31,7 +31,7 @@ Absolutely. We suggest you keep the initial InstantWP setup file somewhere safe 
 
 Just rename the folder that InstantWP is in. 
 
-Only one installation of Instant WordPress will run at once though. 
+Only one installation of InstantWP will run at once though. 
 
 You can install it as many times as you wish and if you change the configuration as [outlined in the wiki](Running-multiple-installations-of-InstantWP-at-the-same-time) each site will run independently. 
  
@@ -243,9 +243,9 @@ Alternatively there is another question ("How do I directly access the files on 
 
 -----
 
-**Who is behind Instant WordPress?**
+**Who is behind InstantWP?**
 
-Seamus Brady, a software developer from Dublin, Ireland, is the creator of Instant WordPress.
+Seamus Brady, a software developer from Dublin, Ireland, is the creator of InstantWP.
 
 His company is called Corvideon.
 
