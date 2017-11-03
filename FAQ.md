@@ -31,14 +31,12 @@ Absolutely. We suggest you keep the initial InstantWP setup file somewhere safe 
 
 Just rename the folder that InstantWP is in. 
 
-Only one installation of InstantWP will run at once though. 
-
-You can install it as many times as you wish and if you change the configuration as [outlined in the wiki](Running-multiple-installations-of-InstantWP-at-the-same-time) each site will run independently. 
+You can install it as many times as you wish, but only one installation of InstantWP will run at once though using the default configuration. If you change the configuration as [outlined in the wiki](Running-multiple-installations-of-InstantWP-at-the-same-time) each site will run independently. After making the suggested changes, you can run multiple installations of InstantWP at once :)
  
 
 -----
 
-**How do I turn off the "Get the Deployment Guide" button?**
+**How do I turn off the "InstantWP Unleashed" button?**
 
 Edit the configuration file and set the showDeployInfo setting to "no".
 
