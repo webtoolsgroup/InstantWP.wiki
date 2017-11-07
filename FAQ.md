@@ -93,7 +93,7 @@ InstantWP is working as designed – it is just a local copy of WP on your machi
 
 -----
 
-**I am getting the error to do with the SimpleXML extension - how do I install this extension?**
+**I am getting an error to do with the SimpleXML extension - how do I install this extension?**
 
 Try opening up an SSH Terminal and typing:
 
