@@ -97,8 +97,9 @@ InstantWP is working as designed – it is just a local copy of WP on your machi
 
 Try opening up an SSH Terminal and typing:
 
-sudo apk update
-sudo apk add php7-simplexml
+`sudo apk update`
+
+`sudo apk add php7-simplexml`
 
 
 -----
