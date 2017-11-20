@@ -96,7 +96,7 @@ InstantWP is working as designed – it is just a local copy of WP on your machi
 
 **I am unable to edit main theme (php) files using the build in WordPress editor after upgrading to version 4.9. I get the following error: "Unable to communicate back with site to check for fatal errors, so the PHP change was reverted. You will need to upload your PHP file change by some other means, such as by using SFTP".**
 
-What can I do about this?**
+**What can I do about this?**
 
 This is an issue with the server configuration on IWPServer. Unfortunately we do not have a fix for it yet (see https://github.com/corvideon/InstantWP/issues/59). This issue is complicated by the fact IWP uses a VM.
 
