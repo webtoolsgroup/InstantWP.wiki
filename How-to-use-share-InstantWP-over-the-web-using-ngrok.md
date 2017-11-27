@@ -1,0 +1,39 @@
+## Overview
+
+InstantWP is not designed for live web servers, BUT in some situations you might wish to share your local InstantWP installation across the web temporarily - for instance to show a client a new design. 
+
+* You can use a free service called ngrok to do this: https://ngrok.com/
+
+### Caveats
+
+* You do need to be comfortable on the command line.
+* You need to make some changes to InstantWP to do this and THINGS CAN BREAK! 
+* Do not attempt this with the only copy of your client's website. Take advantage of the portability of InstantWP and take a copy and use that.
+
+### Steps
+
+* Take a copy of your InstantWP installation and make sure that your original is safe.
+* Download and install ngrok as per the instructions: https://ngrok.com/download
+* Start InstantWP.
+* Open a command line and run the ngrok command as below:
+
+   `ngrok http 10080`
+
+* ngrok will start and give you a subdomain to use for sharing. For instance you may get something like 
+
+   `https://c81c666b.ngrok.io`
+
+* Copy this subdomain into the clipboard.
+* Use the InstantWP Control Panel to open the Web Console and login using iwp/iwp.
+* You need to update the WordPress URLs in the database to use the ngork subdomain.
+* Run the following WP-CLI command to do this using your ngrok subdomain:
+
+   `wp search-replace 127.0.0.1:10080 <ngrok subdomain>`
+
+* In our example, the command will look like this:
+
+   `wp search-replace 127.0.0.1:10080 c81c666b.ngrok.io`
+
+* Now your InstantWP installation will be available over the web using the URL https://<ngrok subdomain>/wordpress
+* In our example, the URL will look like this: https:/c81c666b.ngrok.io/wordpress
+
