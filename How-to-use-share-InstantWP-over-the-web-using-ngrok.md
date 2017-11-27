@@ -25,8 +25,7 @@ InstantWP is not designed for live web servers, BUT in some situations you might
 
 * Copy this subdomain into the clipboard.
 * Use the InstantWP Control Panel to open the Web Console and login using iwp/iwp.
-* You need to update the WordPress URLs in the database to use the ngork subdomain.
-* Run the following WP-CLI command to do this using your ngrok subdomain:
+* You need to update the WordPress URLs in the database to use the ngrok subdomain. Run the following WP-CLI command to do this placing your ngrok subdomain in the command:
 
    `wp search-replace 127.0.0.1:10080 your-ngrok-subdomain.io`
 
@@ -34,6 +33,11 @@ InstantWP is not designed for live web servers, BUT in some situations you might
 
    `wp search-replace 127.0.0.1:10080 c81c666b.ngrok.io`
 
-* Now your InstantWP installation will be available over the web using the URL https://your-ngrok-subdomain.io/wordpress
-* In our example, the URL will look like this: https:/c81c666b.ngrok.io/wordpress
+* Now your InstantWP installation will be available over the web using the URL: 
+
+   `https://your-ngrok-subdomain.io/wordpress`
+
+* In our example, the URL will look like this: 
+
+   `https:/c81c666b.ngrok.io/wordpress`
 
