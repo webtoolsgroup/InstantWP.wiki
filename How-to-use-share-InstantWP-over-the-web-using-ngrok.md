@@ -41,3 +41,13 @@ InstantWP is not designed for live web servers, BUT in some situations you might
 
    `https:/c81c666b.ngrok.io/wordpress`
 
+* You can stop sharing by stopping ngrok running.
+
+* To change InstantWP back to the original URL, run the WP-CLI command in reverse:
+
+   `wp search-replace your-ngrok-subdomain.io 127.0.0.1:10080`
+
+* Of course, you can always just go back to the original copy that you took earlier :)
+
+
+
