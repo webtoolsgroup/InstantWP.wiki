@@ -66,6 +66,13 @@ It can happen that InstantWP does not shut down properly in the background. If t
 Simple – just install InstantWP onto the USB key and it will run as usual.
 
 -----
+
+**Can I share InstantWP over the web temporarily using a service like ngrok?**
+
+Yes! See the wiki: https://github.com/corvideon/InstantWP/wiki/How-to-use-share-InstantWP-over-the-web-using-ngrok
+
+-----
+
  
 **Every time I try to install, the InstantWP Control Panel does not work. Any suggestions?**
 
