@@ -9,6 +9,7 @@ InstantWP is not designed for live web servers, BUT in some situations you might
 * You do need to be comfortable on the command line.
 * You need to make some changes to InstantWP to do this and THINGS CAN BREAK! 
 * Do not attempt this with the only copy of your client's website. Take advantage of the portability of InstantWP and take a copy and use that.
+* This process open up your machine to the internet and has some risks. Please be sure you understand what you are doing with tools like ngrok. If you are unsure, you can always just give a client a copy of InstantWP on a USB key :)
 
 ### Steps
 
