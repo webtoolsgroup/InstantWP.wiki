@@ -8,4 +8,4 @@
 * [Map a drive using SFTP on Windows](Map-a-drive-using-SFTP-on-Windows)
 * [Troubleshooting InstantWP start up issues](Troubleshooting-InstantWP-start-up-issues)
 * [Running multiple installs at the same time](Running-multiple-installations-of-InstantWP-at-the-same-time)
-* [How to use share InstantWP over the web using ngrok] (How-to-use-share-InstantWP-over-the-web-using-ngrok)
+* [How to use share InstantWP over the web using ngrok](How-to-use-share-InstantWP-over-the-web-using-ngrok)
