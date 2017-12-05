@@ -205,6 +205,27 @@ Also see the [troubleshooting guide in the wiki](https://github.com/corvideon/In
  
 -----
 
+**I’m using IWP on a Mac and I get this message when I try to update WordPress or any plugins within the admin console: "Update Failed: Download failed. cURL error 6: Couldn't resolve host 'downloads.wordpress.org'" - what can I do?**
+
+
+This seems to be a known macOS High Sierra issue...
+
+You must edit the /etc/resolv.conf file from the IWP SSH Console to use the Google DNS. Add these lines:
+
+    nameserver 8.8.8.8
+    nameserver 8.8.4.4
+
+To avoid overwriting /etc/resolv.conf on each reboot, you must create the /etc/udhcpc/udhcpc.conf file with the line below:
+ 
+    RESOLV_CONF="NO"
+ 
+That will probably fix it as per the Alpine Linux forum discussion below: 
+
+https://forum.alpinelinux.org/forum/networking/how-avoid-overwriting-etcresolvconf-dhcp
+
+
+-----
+
 **How do I access my InstantWP from a different machine?**
 
 The only thing to caution you about is that IWP is *not* designed for public facing websites. There is no password on the MySQL database for instance. But you can use [ngrok](https://ngrok.com/) to allow secure access to a local webserver like InstantWP.
