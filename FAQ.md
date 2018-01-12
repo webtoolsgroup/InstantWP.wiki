@@ -24,7 +24,27 @@ InstantWP wraps an entire web server into a simple to use interface so that you 
 No! InstantWP is only for testing and development! You will need a web hosting account with WordPress installed to get your website onto the Internet.
 
 -----
- 
+
+**Help! My InstantWP won't start! It just hangs when connecting to the WordPress website!**
+
+Try restarting the web server and database and then refresh the web browser...
+
+Start the SSH Terminal by using the SSH Terminal button on the Advanced Tab of the InstantWP Control Panel.
+
+To restart the web server, do the following:
+
+Type the command `sudo rc-service apache2 restart` and then hit enter.
+The web server should restart without an error.
+
+To restart the database server, do the following:
+
+Type the command `sudo rc-service mariadb restart` and then hit enter.
+The web server should restart without an error.
+
+Also see the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
+
+-----
+
 **Can I install InstantWP more than once?**
 
 Absolutely. We suggest you keep the initial InstantWP setup file somewhere safe and install it as many times as needed. You can even use a different installation for different projects. 
