@@ -34,12 +34,14 @@ Start the SSH Terminal by using the SSH Terminal button on the Advanced Tab of t
 To restart the web server, do the following:
 
 Type the command `sudo rc-service apache2 restart` and then hit enter.
+
 The web server should restart without an error.
 
 To restart the database server, do the following:
 
 Type the command `sudo rc-service mariadb restart` and then hit enter.
-The web server should restart without an error.
+
+The database server should restart without an error.
 
 Also see the [troubleshooting guide in the wiki](https://github.com/corvideon/InstantWP/wiki/Troubleshooting-InstantWP-start-up-issues).
 
