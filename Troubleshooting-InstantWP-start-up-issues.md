@@ -142,7 +142,7 @@ To check the web server, do the following:
 To check the database server, do the following:
 
 * Type the command `sudo rc-service mariadb status` and then hit enter.
-* If the web server is running, it should say `status: started`.
+* If the database server is running, it should say `status: started`.
 
 ## Restart the Database or Web Server using the SSH Terminal
 
@@ -156,4 +156,4 @@ To restart the web server, do the following:
 To restart the database server, do the following:
 
 * Type the command `sudo rc-service mariadb restart` and then hit enter.
-* The web server should restart without an error.
+* The database server should restart without an error.
