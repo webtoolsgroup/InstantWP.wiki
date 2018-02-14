@@ -140,6 +140,7 @@ Try opening up an SSH Terminal and typing:
 
 `sudo apk add php7-simplexml`
 
+Just restart IWP afterwards and all should be well.
 
 -----
 
