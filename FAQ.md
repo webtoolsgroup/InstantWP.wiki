@@ -80,7 +80,17 @@ In fact InstantWP is developed on a Mac :)
 It can happen that InstantWP does not shut down properly in the background. If this happens, you will need to reboot your machine and then delete or move the InstantWP files.
 
 -----
- 
+
+**Where are all my WordPress theme and plugins files stored in IWP 5.x?**
+
+Your files are quite safe and stored in the embedded Linux Virtual Machine (VM).
+The Linux VM is actually in a "qcow2" file in the vm folder if you look.
+This is where the entire server is squashed up when it is not running.
+When you start IWP 5.x, the Linux VM starts and the files and folders in the VM are available via a web file manager.
+It runs in the RAM in your machine, hence the WP files are only available when IWP is running.
+
+-----
+
 **How do I put WordPress on a USB key?**
 
 Simple – just install InstantWP onto the USB key and it will run as usual.
