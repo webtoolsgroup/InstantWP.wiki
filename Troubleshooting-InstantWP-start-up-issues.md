@@ -21,7 +21,7 @@ The most important first thing is:
 * **Take backups as you go**: You should be backing up your code anyway as you make changes. There are [dozens of backup plugins available](https://wordpress.org/plugins/search/backup/). There is something for every budget, free or otherwise. You owe it to yourself to try a few and see what works for you. Most will work fine in InstantWP.
 * **Check your firewall and anti-virus (AV) software**: InstantWP will launch various network services at startup and sometimes these will get blocked by over-zealous firewall and AV software. Try turning these off temporarily and see if InstantWP starts correctly again. If so, you may need to adjust the firewall / AV settings to allow InstantWP to work. Don't forget to turn the firewall and AV back on!
 * Try running InstantWP from a different folder, perhaps the Desktop, to see if the problem is with permissions.
-* Try removing any spaces from the folder name / path to InstantWP - this can sometimes cause issues.
+* Try removing any spaces from the folder name / path to InstantWP - this can sometimes cause issues. See the issue at https://github.com/corvideon/InstantWP/issues/34#issuecomment-321553579 for more details.
 
 <hr/>
 
